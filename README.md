@@ -16,7 +16,6 @@ I am a Senior Developer/Engineer with 15 years of experience building and mainta
 | Project | What it is | Stack |
 |---|---|---|
 | [mdterm](https://github.com/fasterinnerlooper/mdterm) | Terminal renderer for Markdown files | C# |
-| [PlainGov-MCP](https://github.com/fasterinnerlooper/PlainGov-MCP) | Retrieval-first MCP server for government program info | JavaScript |
 | [Sandstone](https://github.com/fasterinnerlooper/Sandstone) | WCAG+ Solarized-inspired Windows Terminal theme | JSON |
 | [visage](https://github.com/fasterinnerlooper/visage) | Convention-based visual component testing | — |
 | [DayByDay](https://github.com/fasterinnerlooper/DayByDay) | Multi-day time-lapse app | Dart / Flutter |
@@ -46,5 +45,3 @@ I am a Senior Developer/Engineer with 15 years of experience building and mainta
 </div>
 
 ---
-
-<sub>Open to interesting collaborations.</sub>
