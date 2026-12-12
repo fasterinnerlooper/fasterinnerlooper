@@ -17,8 +17,7 @@ I am a Senior Developer/Engineer with 15 years of experience building and mainta
 |---|---|---|
 | [mdterm](https://github.com/fasterinnerlooper/mdterm) | Terminal renderer for Markdown files | C# |
 | [Sandstone](https://github.com/fasterinnerlooper/Sandstone) | WCAG+ Solarized-inspired Windows Terminal theme | JSON |
-| [visage](https://github.com/fasterinnerlooper/visage) | Convention-based visual component testing | — |
-| [DayByDay](https://github.com/fasterinnerlooper/DayByDay) | Multi-day time-lapse app | Dart / Flutter |
+| [low-clearance](https://github.com/fasterinnerlooper/low-clearance) | Local AI runner designed to maximize VRAM usage | TypeScript |
 
 ## <img src="https://api.iconify.design/lucide/wrench.svg?color=%23888" height="20" /> Tech Stack
 
